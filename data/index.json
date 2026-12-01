@@ -14,11 +14,11 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1796136083,
-      "lowest_price": 7998.0,
-      "lowest_price_stops": 1,
+      "checked_at": 1796136674,
+      "lowest_price": 7632.0,
+      "lowest_price_stops": null,
       "lowest_price_duration_minutes": 1045,
-      "flight_count": 9,
+      "flight_count": 10,
       "match_count": 0
     }
   },
@@ -37,8 +37,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1796136111,
-      "lowest_price": 7998.0,
+      "checked_at": 1796136699,
+      "lowest_price": 8000.0,
       "lowest_price_stops": null,
       "lowest_price_duration_minutes": 1045,
       "flight_count": 10,
@@ -60,8 +60,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1796136147,
-      "lowest_price": 12295.0,
+      "checked_at": 1796136733,
+      "lowest_price": 12296.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 185,
       "flight_count": 8,
@@ -83,7 +83,7 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1796136179,
+      "checked_at": 1796136761,
       "lowest_price": 8018.0,
       "lowest_price_stops": null,
       "lowest_price_duration_minutes": 1045,
@@ -106,8 +106,8 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1796136207,
-      "lowest_price": 25034.0,
+      "checked_at": 1796136791,
+      "lowest_price": 25030.0,
       "lowest_price_stops": null,
       "lowest_price_duration_minutes": 1160,
       "flight_count": 8,
@@ -129,10 +129,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1796136239,
-      "lowest_price": 7233.0,
+      "checked_at": 1796136820,
+      "lowest_price": 7207.0,
       "lowest_price_stops": null,
-      "lowest_price_duration_minutes": 1275,
+      "lowest_price_duration_minutes": 1045,
       "flight_count": 10,
       "match_count": 0
     }
