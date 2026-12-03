@@ -14,8 +14,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1796295707,
-      "lowest_price": 9139.0,
+      "checked_at": 1796296306,
+      "lowest_price": 9321.0,
       "lowest_price_stops": null,
       "lowest_price_duration_minutes": 1110,
       "flight_count": 12,
@@ -37,9 +37,9 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1796295738,
-      "lowest_price": 9139.0,
-      "lowest_price_stops": null,
+      "checked_at": 1796296332,
+      "lowest_price": 9321.0,
+      "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 1110,
       "flight_count": 12,
       "match_count": 0
@@ -60,8 +60,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1796295770,
-      "lowest_price": 12467.0,
+      "checked_at": 1796296368,
+      "lowest_price": 12594.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 185,
       "flight_count": 8,
@@ -83,8 +83,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1796295802,
-      "lowest_price": 9102.0,
+      "checked_at": 1796296401,
+      "lowest_price": 9312.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 12,
@@ -106,8 +106,8 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1796295834,
-      "lowest_price": 25357.0,
+      "checked_at": 1796296435,
+      "lowest_price": 25358.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 1160,
       "flight_count": 8,
@@ -129,9 +129,9 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1796295864,
-      "lowest_price": 9080.0,
-      "lowest_price_stops": null,
+      "checked_at": 1796296470,
+      "lowest_price": 9210.0,
+      "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 1045,
       "flight_count": 12,
       "match_count": 0
