@@ -14,8 +14,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1796634097,
-      "lowest_price": 8147.0,
+      "checked_at": 1796634678,
+      "lowest_price": 8148.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
@@ -37,8 +37,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1796634120,
-      "lowest_price": 8147.0,
+      "checked_at": 1796634704,
+      "lowest_price": 8148.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
@@ -60,10 +60,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1796634152,
-      "lowest_price": 11531.0,
+      "checked_at": 1796634737,
+      "lowest_price": 11085.0,
       "lowest_price_stops": 0,
-      "lowest_price_duration_minutes": 185,
+      "lowest_price_duration_minutes": 195,
       "flight_count": 8,
       "match_count": 0
     }
@@ -83,8 +83,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1796634188,
-      "lowest_price": 8147.0,
+      "checked_at": 1796634769,
+      "lowest_price": 8148.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
@@ -106,9 +106,9 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1796634217,
-      "lowest_price": 25367.0,
-      "lowest_price_stops": null,
+      "checked_at": 1796634820,
+      "lowest_price": 25368.0,
+      "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 1160,
       "flight_count": 8,
       "match_count": 0
@@ -129,8 +129,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1796634246,
-      "lowest_price": 8147.0,
+      "checked_at": 1796634852,
+      "lowest_price": 8148.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
