@@ -1,21 +1,21 @@
 [
   {
-    "id": "route-25",
-    "issue_number": 25,
+    "id": "route-26",
+    "issue_number": 26,
     "issue_title": "[route] VN3",
     "origin": "TPE",
     "destination": "SGN",
     "trip_type": "round_trip",
     "date": "2026-11-07",
-    "return_date": "2026-11-08",
+    "return_date": "2026-11-09",
     "budget": 6000.0,
     "currency": "TWD",
     "notify_channel": "discord",
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797570102,
-      "lowest_price": 9319.0,
+      "checked_at": 1797570673,
+      "lowest_price": 8604.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 11,
@@ -37,7 +37,7 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797570134,
+      "checked_at": 1797570697,
       "lowest_price": 8604.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
@@ -60,11 +60,34 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797570166,
+      "checked_at": 1797570727,
       "lowest_price": 11414.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 185,
       "flight_count": 8,
+      "match_count": 0
+    }
+  },
+  {
+    "id": "route-25",
+    "issue_number": 25,
+    "issue_title": "[route] VN3",
+    "origin": "TPE",
+    "destination": "SGN",
+    "trip_type": "round_trip",
+    "date": "2026-11-07",
+    "return_date": "2026-11-08",
+    "budget": 6000.0,
+    "currency": "TWD",
+    "notify_channel": "discord",
+    "max_duration_minutes": 240.0,
+    "active": true,
+    "latest": {
+      "checked_at": 1797570754,
+      "lowest_price": 9319.0,
+      "lowest_price_stops": 0,
+      "lowest_price_duration_minutes": 220,
+      "flight_count": 11,
       "match_count": 0
     }
   },
@@ -83,7 +106,7 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1797570199,
+      "checked_at": 1797570787,
       "lowest_price": 25182.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 1160,
@@ -106,31 +129,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797570232,
+      "checked_at": 1797570814,
       "lowest_price": 8228.0,
-      "lowest_price_stops": 0,
-      "lowest_price_duration_minutes": 220,
-      "flight_count": 11,
-      "match_count": 0
-    }
-  },
-  {
-    "id": "route-26",
-    "issue_number": 26,
-    "issue_title": "[route] VN3",
-    "origin": "TPE",
-    "destination": "SGN",
-    "trip_type": "round_trip",
-    "date": "2026-11-07",
-    "return_date": "2026-11-09",
-    "budget": 6000.0,
-    "currency": "TWD",
-    "notify_channel": "discord",
-    "max_duration_minutes": 240.0,
-    "active": true,
-    "latest": {
-      "checked_at": 1797570260,
-      "lowest_price": 8604.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 11,
