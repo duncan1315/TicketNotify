@@ -14,10 +14,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797929488,
+      "checked_at": 1797930134,
       "lowest_price": 8913.0,
-      "lowest_price_stops": 1,
-      "lowest_price_duration_minutes": 375,
+      "lowest_price_stops": null,
+      "lowest_price_duration_minutes": 350,
       "flight_count": 12,
       "match_count": 0
     }
@@ -37,10 +37,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797929515,
-      "lowest_price": 9372.0,
+      "checked_at": 1797930208,
+      "lowest_price": 8950.0,
       "lowest_price_stops": 1,
-      "lowest_price_duration_minutes": 350,
+      "lowest_price_duration_minutes": 1715,
       "flight_count": 12,
       "match_count": 0
     }
@@ -60,8 +60,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797929538,
-      "lowest_price": 10939.0,
+      "checked_at": 1797930241,
+      "lowest_price": 10901.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 185,
       "flight_count": 8,
@@ -83,7 +83,7 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1797929563,
+      "checked_at": 1797930301,
       "lowest_price": 25235.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 1160,
@@ -106,8 +106,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797929588,
-      "lowest_price": 9372.0,
+      "checked_at": 1797930337,
+      "lowest_price": 9124.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 350,
       "flight_count": 12,
@@ -129,10 +129,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797929618,
-      "lowest_price": 9372.0,
+      "checked_at": 1797930373,
+      "lowest_price": 8952.0,
       "lowest_price_stops": 1,
-      "lowest_price_duration_minutes": 350,
+      "lowest_price_duration_minutes": 1715,
       "flight_count": 12,
       "match_count": 0
     }
