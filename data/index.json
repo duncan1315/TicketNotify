@@ -14,11 +14,11 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797999683,
+      "checked_at": 1798000293,
       "lowest_price": 9709.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 350,
-      "flight_count": 8,
+      "flight_count": 11,
       "match_count": 0
     }
   },
@@ -37,11 +37,11 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797999711,
+      "checked_at": 1798000319,
       "lowest_price": 9129.0,
-      "lowest_price_stops": 1,
-      "lowest_price_duration_minutes": 955,
-      "flight_count": 8,
+      "lowest_price_stops": null,
+      "lowest_price_duration_minutes": 350,
+      "flight_count": 9,
       "match_count": 0
     }
   },
@@ -60,7 +60,7 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797999734,
+      "checked_at": 1798000344,
       "lowest_price": 10395.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 185,
@@ -83,7 +83,7 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1797999758,
+      "checked_at": 1798000369,
       "lowest_price": 25203.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 1160,
@@ -106,8 +106,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797999784,
-      "lowest_price": 9851.0,
+      "checked_at": 1798000397,
+      "lowest_price": 9129.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 350,
       "flight_count": 8,
@@ -129,11 +129,11 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797999809,
+      "checked_at": 1798000422,
       "lowest_price": 9129.0,
       "lowest_price_stops": 1,
-      "lowest_price_duration_minutes": 955,
-      "flight_count": 8,
+      "lowest_price_duration_minutes": 350,
+      "flight_count": 9,
       "match_count": 0
     }
   }
