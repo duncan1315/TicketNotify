@@ -14,8 +14,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797996694,
-      "lowest_price": 9960.0,
+      "checked_at": 1797997281,
+      "lowest_price": 9126.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 350,
       "flight_count": 8,
@@ -37,10 +37,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797996728,
-      "lowest_price": 9370.0,
+      "checked_at": 1797997311,
+      "lowest_price": 9126.0,
       "lowest_price_stops": 1,
-      "lowest_price_duration_minutes": 955,
+      "lowest_price_duration_minutes": 350,
       "flight_count": 8,
       "match_count": 0
     }
@@ -60,8 +60,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797996759,
-      "lowest_price": 10428.0,
+      "checked_at": 1797997340,
+      "lowest_price": 10429.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 185,
       "flight_count": 8,
@@ -83,8 +83,8 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1797996791,
-      "lowest_price": 25219.0,
+      "checked_at": 1797997368,
+      "lowest_price": 25217.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 1160,
       "flight_count": 8,
@@ -106,8 +106,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797996826,
-      "lowest_price": 10475.0,
+      "checked_at": 1797997400,
+      "lowest_price": 9126.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 350,
       "flight_count": 8,
@@ -129,10 +129,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1797996853,
-      "lowest_price": 9370.0,
+      "checked_at": 1797997424,
+      "lowest_price": 9126.0,
       "lowest_price_stops": 1,
-      "lowest_price_duration_minutes": 955,
+      "lowest_price_duration_minutes": 350,
       "flight_count": 8,
       "match_count": 0
     }
