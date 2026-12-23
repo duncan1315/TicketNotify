@@ -14,9 +14,9 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798055473,
+      "checked_at": 1798056109,
       "lowest_price": 9326.0,
-      "lowest_price_stops": 1,
+      "lowest_price_stops": null,
       "lowest_price_duration_minutes": 350,
       "flight_count": 13,
       "match_count": 0
@@ -37,10 +37,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798055497,
-      "lowest_price": 9171.0,
+      "checked_at": 1798056136,
+      "lowest_price": 9188.0,
       "lowest_price_stops": 1,
-      "lowest_price_duration_minutes": 410,
+      "lowest_price_duration_minutes": 355,
       "flight_count": 8,
       "match_count": 0
     }
@@ -60,10 +60,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798055522,
-      "lowest_price": 12889.0,
+      "checked_at": 1798056163,
+      "lowest_price": 12790.0,
       "lowest_price_stops": 0,
-      "lowest_price_duration_minutes": 190,
+      "lowest_price_duration_minutes": 185,
       "flight_count": 8,
       "match_count": 0
     }
@@ -83,8 +83,8 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1798055549,
-      "lowest_price": 27119.0,
+      "checked_at": 1798056192,
+      "lowest_price": 26270.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 1160,
       "flight_count": 8,
@@ -106,8 +106,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798055573,
-      "lowest_price": 9171.0,
+      "checked_at": 1798056219,
+      "lowest_price": 9188.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 350,
       "flight_count": 8,
@@ -129,7 +129,7 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798055599,
+      "checked_at": 1798056246,
       "lowest_price": 9188.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 355,
