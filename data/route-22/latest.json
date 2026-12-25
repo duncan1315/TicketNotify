@@ -1,8 +1,8 @@
 {
-  "checked_at": 1798230770,
-  "lowest_price": 25225.0,
-  "lowest_price_stops": null,
-  "lowest_price_duration_minutes": 1025,
+  "checked_at": 1798231365,
+  "lowest_price": 25121.0,
+  "lowest_price_stops": 1,
+  "lowest_price_duration_minutes": 1750,
   "flight_count": 8,
-  "match_count": 1
+  "match_count": 0
 }
