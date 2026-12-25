@@ -14,11 +14,11 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798191129,
-      "lowest_price": 12669.0,
+      "checked_at": 1798191709,
+      "lowest_price": 12664.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 210,
-      "flight_count": 8,
+      "flight_count": 10,
       "match_count": 0
     }
   },
@@ -37,7 +37,7 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798191155,
+      "checked_at": 1798191738,
       "lowest_price": 13256.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 185,
@@ -60,11 +60,11 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798191184,
-      "lowest_price": 15421.0,
-      "lowest_price_stops": 0,
-      "lowest_price_duration_minutes": 210,
-      "flight_count": 8,
+      "checked_at": 1798191768,
+      "lowest_price": null,
+      "lowest_price_stops": null,
+      "lowest_price_duration_minutes": null,
+      "flight_count": 0,
       "match_count": 0
     }
   },
@@ -83,12 +83,12 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1798191214,
-      "lowest_price": 25225.0,
+      "checked_at": 1798191828,
+      "lowest_price": 25121.0,
       "lowest_price_stops": null,
       "lowest_price_duration_minutes": 1390,
       "flight_count": 8,
-      "match_count": 0
+      "match_count": 1
     }
   },
   {
@@ -106,7 +106,7 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798191245,
+      "checked_at": 1798191858,
       "lowest_price": null,
       "lowest_price_stops": null,
       "lowest_price_duration_minutes": null,
@@ -129,11 +129,11 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798191275,
-      "lowest_price": 14724.0,
-      "lowest_price_stops": 0,
-      "lowest_price_duration_minutes": 205,
-      "flight_count": 8,
+      "checked_at": 1798191889,
+      "lowest_price": null,
+      "lowest_price_stops": null,
+      "lowest_price_duration_minutes": null,
+      "flight_count": 0,
       "match_count": 0
     }
   }
