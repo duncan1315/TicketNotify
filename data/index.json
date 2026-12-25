@@ -14,11 +14,11 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798172497,
-      "lowest_price": 11762.0,
+      "checked_at": 1798173098,
+      "lowest_price": 11695.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
-      "flight_count": 9,
+      "flight_count": 8,
       "match_count": 0
     }
   },
@@ -37,7 +37,7 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798172524,
+      "checked_at": 1798173128,
       "lowest_price": 14353.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
@@ -60,10 +60,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798172552,
-      "lowest_price": 13305.0,
+      "checked_at": 1798173157,
+      "lowest_price": 13102.0,
       "lowest_price_stops": 0,
-      "lowest_price_duration_minutes": 190,
+      "lowest_price_duration_minutes": 185,
       "flight_count": 8,
       "match_count": 0
     }
@@ -83,10 +83,10 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1798172580,
+      "checked_at": 1798173192,
       "lowest_price": 25121.0,
       "lowest_price_stops": 1,
-      "lowest_price_duration_minutes": 1025,
+      "lowest_price_duration_minutes": 1390,
       "flight_count": 8,
       "match_count": 0
     }
@@ -106,8 +106,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798172610,
-      "lowest_price": 13783.0,
+      "checked_at": 1798173221,
+      "lowest_price": 13820.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
@@ -129,8 +129,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798172637,
-      "lowest_price": 14487.0,
+      "checked_at": 1798173249,
+      "lowest_price": 14852.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
