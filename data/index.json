@@ -14,11 +14,11 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798281095,
+      "checked_at": 1798281688,
       "lowest_price": 10462.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
-      "flight_count": 9,
+      "flight_count": 10,
       "match_count": 0
     }
   },
@@ -37,8 +37,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798281120,
-      "lowest_price": 12614.0,
+      "checked_at": 1798281712,
+      "lowest_price": 12698.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
@@ -60,10 +60,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798281148,
-      "lowest_price": 12925.0,
+      "checked_at": 1798281741,
+      "lowest_price": 13117.0,
       "lowest_price_stops": 0,
-      "lowest_price_duration_minutes": 190,
+      "lowest_price_duration_minutes": 185,
       "flight_count": 8,
       "match_count": 0
     }
@@ -83,8 +83,8 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1798281474,
-      "lowest_price": 25972.0,
+      "checked_at": 1798281786,
+      "lowest_price": 26217.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 1350,
       "flight_count": 8,
@@ -106,8 +106,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798281501,
-      "lowest_price": 9202.0,
+      "checked_at": 1798281813,
+      "lowest_price": 9162.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
@@ -129,8 +129,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798281530,
-      "lowest_price": 12668.0,
+      "checked_at": 1798281838,
+      "lowest_price": 12458.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
