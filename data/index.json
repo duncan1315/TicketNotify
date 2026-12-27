@@ -14,7 +14,7 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798362701,
+      "checked_at": 1798363282,
       "lowest_price": 11598.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
@@ -37,8 +37,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798362728,
-      "lowest_price": 9083.0,
+      "checked_at": 1798363310,
+      "lowest_price": 9162.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
@@ -60,8 +60,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798362754,
-      "lowest_price": 13310.0,
+      "checked_at": 1798363340,
+      "lowest_price": 13330.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 185,
       "flight_count": 8,
@@ -83,10 +83,10 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1798362795,
-      "lowest_price": 25003.0,
+      "checked_at": 1798363378,
+      "lowest_price": 25408.0,
       "lowest_price_stops": 1,
-      "lowest_price_duration_minutes": 1390,
+      "lowest_price_duration_minutes": 1025,
       "flight_count": 8,
       "match_count": 1
     }
@@ -106,7 +106,7 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798362823,
+      "checked_at": 1798363405,
       "lowest_price": 9139.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
@@ -129,8 +129,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798362850,
-      "lowest_price": 9192.0,
+      "checked_at": 1798363433,
+      "lowest_price": 9187.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
