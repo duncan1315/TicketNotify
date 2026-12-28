@@ -14,7 +14,7 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798492996,
+      "checked_at": 1798493497,
       "lowest_price": 10152.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 355,
@@ -37,11 +37,11 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798493026,
-      "lowest_price": null,
-      "lowest_price_stops": null,
-      "lowest_price_duration_minutes": null,
-      "flight_count": 0,
+      "checked_at": 1798493522,
+      "lowest_price": 9760.0,
+      "lowest_price_stops": 1,
+      "lowest_price_duration_minutes": 355,
+      "flight_count": 8,
       "match_count": 0
     }
   },
@@ -60,8 +60,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798493056,
-      "lowest_price": 12884.0,
+      "checked_at": 1798493549,
+      "lowest_price": 12997.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 185,
       "flight_count": 8,
@@ -83,10 +83,10 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1798493086,
-      "lowest_price": 27222.0,
+      "checked_at": 1798493576,
+      "lowest_price": 26079.0,
       "lowest_price_stops": 1,
-      "lowest_price_duration_minutes": 1160,
+      "lowest_price_duration_minutes": 1350,
       "flight_count": 8,
       "match_count": 0
     }
@@ -106,10 +106,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798493117,
-      "lowest_price": 9760.0,
+      "checked_at": 1798493602,
+      "lowest_price": 9829.0,
       "lowest_price_stops": 1,
-      "lowest_price_duration_minutes": 355,
+      "lowest_price_duration_minutes": 960,
       "flight_count": 8,
       "match_count": 0
     }
@@ -129,7 +129,7 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798493145,
+      "checked_at": 1798493629,
       "lowest_price": 9760.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 355,
