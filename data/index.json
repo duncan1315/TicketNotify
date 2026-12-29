@@ -1,46 +1,23 @@
 [
   {
-    "id": "route-25",
-    "issue_number": 25,
+    "id": "route-26",
+    "issue_number": 26,
     "issue_title": "[route] VN3",
     "origin": "TPE",
     "destination": "SGN",
     "trip_type": "round_trip",
     "date": "2026-11-07",
-    "return_date": "2026-11-08",
+    "return_date": "2026-11-09",
     "budget": 6000.0,
     "currency": "TWD",
     "notify_channel": "discord",
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798555290,
-      "lowest_price": 12813.0,
-      "lowest_price_stops": 1,
-      "lowest_price_duration_minutes": 755,
-      "flight_count": 10,
-      "match_count": 0
-    }
-  },
-  {
-    "id": "route-23",
-    "issue_number": 23,
-    "issue_title": "[route] VN",
-    "origin": "TPE",
-    "destination": "SGN",
-    "trip_type": "round_trip",
-    "date": "2026-11-06",
-    "return_date": "2026-11-08",
-    "budget": 6000.0,
-    "currency": "TWD",
-    "notify_channel": "discord",
-    "max_duration_minutes": 240.0,
-    "active": true,
-    "latest": {
-      "checked_at": 1798555320,
-      "lowest_price": 10919.0,
-      "lowest_price_stops": null,
-      "lowest_price_duration_minutes": 1700,
+      "checked_at": 1798555925,
+      "lowest_price": 10911.0,
+      "lowest_price_stops": 0,
+      "lowest_price_duration_minutes": 220,
       "flight_count": 8,
       "match_count": 0
     }
@@ -60,10 +37,33 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798555348,
-      "lowest_price": 11721.0,
+      "checked_at": 1798555957,
+      "lowest_price": 11503.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 185,
+      "flight_count": 8,
+      "match_count": 0
+    }
+  },
+  {
+    "id": "route-23",
+    "issue_number": 23,
+    "issue_title": "[route] VN",
+    "origin": "TPE",
+    "destination": "SGN",
+    "trip_type": "round_trip",
+    "date": "2026-11-06",
+    "return_date": "2026-11-08",
+    "budget": 6000.0,
+    "currency": "TWD",
+    "notify_channel": "discord",
+    "max_duration_minutes": 240.0,
+    "active": true,
+    "latest": {
+      "checked_at": 1798555984,
+      "lowest_price": 10513.0,
+      "lowest_price_stops": 1,
+      "lowest_price_duration_minutes": 1700,
       "flight_count": 8,
       "match_count": 0
     }
@@ -83,12 +83,35 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1798555377,
-      "lowest_price": 26366.0,
+      "checked_at": 1798556012,
+      "lowest_price": 27203.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 1245,
       "flight_count": 8,
       "match_count": 1
+    }
+  },
+  {
+    "id": "route-25",
+    "issue_number": 25,
+    "issue_title": "[route] VN3",
+    "origin": "TPE",
+    "destination": "SGN",
+    "trip_type": "round_trip",
+    "date": "2026-11-07",
+    "return_date": "2026-11-08",
+    "budget": 6000.0,
+    "currency": "TWD",
+    "notify_channel": "discord",
+    "max_duration_minutes": 240.0,
+    "active": true,
+    "latest": {
+      "checked_at": 1798556042,
+      "lowest_price": 11102.0,
+      "lowest_price_stops": 1,
+      "lowest_price_duration_minutes": 765,
+      "flight_count": 8,
+      "match_count": 0
     }
   },
   {
@@ -106,33 +129,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798555405,
-      "lowest_price": 16211.0,
-      "lowest_price_stops": 1,
-      "lowest_price_duration_minutes": 1115,
-      "flight_count": 8,
-      "match_count": 0
-    }
-  },
-  {
-    "id": "route-26",
-    "issue_number": 26,
-    "issue_title": "[route] VN3",
-    "origin": "TPE",
-    "destination": "SGN",
-    "trip_type": "round_trip",
-    "date": "2026-11-07",
-    "return_date": "2026-11-09",
-    "budget": 6000.0,
-    "currency": "TWD",
-    "notify_channel": "discord",
-    "max_duration_minutes": 240.0,
-    "active": true,
-    "latest": {
-      "checked_at": 1798555433,
-      "lowest_price": 10755.0,
-      "lowest_price_stops": 1,
-      "lowest_price_duration_minutes": 1700,
+      "checked_at": 1798556075,
+      "lowest_price": 15520.0,
+      "lowest_price_stops": 0,
+      "lowest_price_duration_minutes": 220,
       "flight_count": 8,
       "match_count": 0
     }
