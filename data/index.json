@@ -14,8 +14,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798571498,
-      "lowest_price": 12637.0,
+      "checked_at": 1798572076,
+      "lowest_price": 12119.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
@@ -37,8 +37,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798571524,
-      "lowest_price": 17021.0,
+      "checked_at": 1798572098,
+      "lowest_price": 16066.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
@@ -60,8 +60,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798571553,
-      "lowest_price": 11407.0,
+      "checked_at": 1798572125,
+      "lowest_price": 11382.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 185,
       "flight_count": 8,
@@ -83,12 +83,12 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1798571582,
-      "lowest_price": 25816.0,
-      "lowest_price_stops": null,
+      "checked_at": 1798572154,
+      "lowest_price": 25972.0,
+      "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 1350,
       "flight_count": 8,
-      "match_count": 1
+      "match_count": 0
     }
   },
   {
@@ -106,8 +106,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798571609,
-      "lowest_price": 19037.0,
+      "checked_at": 1798572177,
+      "lowest_price": 18257.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
@@ -129,8 +129,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798571634,
-      "lowest_price": 17021.0,
+      "checked_at": 1798572198,
+      "lowest_price": 15841.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
