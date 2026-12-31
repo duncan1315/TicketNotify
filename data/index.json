@@ -14,10 +14,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798696911,
-      "lowest_price": 9434.0,
-      "lowest_price_stops": 1,
-      "lowest_price_duration_minutes": 350,
+      "checked_at": 1798697487,
+      "lowest_price": 11396.0,
+      "lowest_price_stops": 0,
+      "lowest_price_duration_minutes": 220,
       "flight_count": 9,
       "match_count": 0
     }
@@ -37,8 +37,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798696938,
-      "lowest_price": 13792.0,
+      "checked_at": 1798697514,
+      "lowest_price": 13788.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
@@ -60,8 +60,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798696969,
-      "lowest_price": 11522.0,
+      "checked_at": 1798697539,
+      "lowest_price": 11747.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 185,
       "flight_count": 8,
@@ -83,8 +83,8 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1798697002,
-      "lowest_price": 26140.0,
+      "checked_at": 1798697564,
+      "lowest_price": 26547.0,
       "lowest_price_stops": 1,
       "lowest_price_duration_minutes": 1160,
       "flight_count": 8,
@@ -106,8 +106,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798697029,
-      "lowest_price": 10742.0,
+      "checked_at": 1798697590,
+      "lowest_price": 10728.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
@@ -129,8 +129,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798697057,
-      "lowest_price": 13792.0,
+      "checked_at": 1798697617,
+      "lowest_price": 13917.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
