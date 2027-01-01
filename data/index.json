@@ -14,7 +14,7 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798809082,
+      "checked_at": 1798809680,
       "lowest_price": 8918.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
@@ -37,10 +37,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798809112,
-      "lowest_price": 10590.0,
+      "checked_at": 1798809711,
+      "lowest_price": 10999.0,
       "lowest_price_stops": 0,
-      "lowest_price_duration_minutes": 205,
+      "lowest_price_duration_minutes": 220,
       "flight_count": 8,
       "match_count": 0
     }
@@ -60,8 +60,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798809142,
-      "lowest_price": 13943.0,
+      "checked_at": 1798809740,
+      "lowest_price": 14047.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
@@ -83,10 +83,10 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1798809165,
-      "lowest_price": 26086.0,
-      "lowest_price_stops": null,
-      "lowest_price_duration_minutes": 1160,
+      "checked_at": 1798809806,
+      "lowest_price": 26386.0,
+      "lowest_price_stops": 1,
+      "lowest_price_duration_minutes": 1245,
       "flight_count": 8,
       "match_count": 0
     }
@@ -106,8 +106,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798809195,
-      "lowest_price": 11534.0,
+      "checked_at": 1798809835,
+      "lowest_price": 11732.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 185,
       "flight_count": 8,
@@ -129,10 +129,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798809222,
-      "lowest_price": 11092.0,
+      "checked_at": 1798809862,
+      "lowest_price": 11197.0,
       "lowest_price_stops": 0,
-      "lowest_price_duration_minutes": 205,
+      "lowest_price_duration_minutes": 220,
       "flight_count": 8,
       "match_count": 0
     }
