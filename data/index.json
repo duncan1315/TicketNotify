@@ -14,7 +14,7 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798762885,
+      "checked_at": 1798763498,
       "lowest_price": 8599.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 205,
@@ -37,10 +37,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798762916,
-      "lowest_price": 9448.0,
+      "checked_at": 1798763524,
+      "lowest_price": 9364.0,
       "lowest_price_stops": 0,
-      "lowest_price_duration_minutes": 210,
+      "lowest_price_duration_minutes": 205,
       "flight_count": 8,
       "match_count": 0
     }
@@ -60,8 +60,8 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798762947,
-      "lowest_price": 13198.0,
+      "checked_at": 1798763552,
+      "lowest_price": 13798.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 220,
       "flight_count": 8,
@@ -83,10 +83,10 @@
     "max_duration_minutes": 900.0,
     "active": true,
     "latest": {
-      "checked_at": 1798762980,
-      "lowest_price": 26242.0,
+      "checked_at": 1798763580,
+      "lowest_price": 25833.0,
       "lowest_price_stops": 1,
-      "lowest_price_duration_minutes": 1350,
+      "lowest_price_duration_minutes": 1160,
       "flight_count": 8,
       "match_count": 0
     }
@@ -106,7 +106,7 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798763008,
+      "checked_at": 1798763606,
       "lowest_price": 11524.0,
       "lowest_price_stops": 0,
       "lowest_price_duration_minutes": 185,
@@ -129,10 +129,10 @@
     "max_duration_minutes": 240.0,
     "active": true,
     "latest": {
-      "checked_at": 1798763036,
-      "lowest_price": 9344.0,
+      "checked_at": 1798763632,
+      "lowest_price": 9488.0,
       "lowest_price_stops": 0,
-      "lowest_price_duration_minutes": 220,
+      "lowest_price_duration_minutes": 210,
       "flight_count": 8,
       "match_count": 0
     }
